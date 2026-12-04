@@ -2,52 +2,15 @@
   "title": "GitHub Systemverilog Languages Weekly Trending",
   "description": "Weekly Trending of Systemverilog Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Fri, 04 Dec 2026 07:18:15 GMT",
+  "pubDate": "Fri, 04 Dec 2026 13:18:19 GMT",
   "items": [
-    {
-      "title": "lowRISC/opentitan",
-      "url": "https://github.com/lowRISC/opentitan",
-      "description": "OpenTitan: Open source silicon root of trust",
-      "language": "SystemVerilog",
-      "languageColor": "#DAE1C2",
-      "stars": "3,810",
-      "forks": "1,181",
-      "addStars": "24",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/104845?s=40&v=4",
-          "name": "rswarbrick",
-          "url": "https://github.com/rswarbrick"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/41358501?s=40&v=4",
-          "name": "msfschaffner",
-          "url": "https://github.com/msfschaffner"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11466553?s=40&v=4",
-          "name": "cindychip",
-          "url": "https://github.com/cindychip"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5633066?s=40&v=4",
-          "name": "timothytrippel",
-          "url": "https://github.com/timothytrippel"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/20307557?s=40&v=4",
-          "name": "vogelpi",
-          "url": "https://github.com/vogelpi"
-        }
-      ]
-    },
     {
       "title": "adam-maj/tiny-gpu",
       "url": "https://github.com/adam-maj/tiny-gpu",
       "description": "A minimal GPU design in Verilog to learn how GPUs work from the ground up",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "13,913",
+      "stars": "13,914",
       "forks": "1,369",
       "addStars": "333",
       "contributors": [
@@ -70,6 +33,43 @@
           "avatar": "https://avatars.githubusercontent.com/u/38108242?s=40&v=4",
           "name": "xianbaoqian",
           "url": "https://github.com/xianbaoqian"
+        }
+      ]
+    },
+    {
+      "title": "verilator/verilator",
+      "url": "https://github.com/verilator/verilator",
+      "description": "Verilator open-source SystemVerilog simulator and lint system",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "4,133",
+      "forks": "1,008",
+      "addStars": "19",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1180685?s=40&v=4",
+          "name": "wsnyder",
+          "url": "https://github.com/wsnyder"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/16000351?s=40&v=4",
+          "name": "gezalore",
+          "url": "https://github.com/gezalore"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26442738?s=40&v=4",
+          "name": "RRozak",
+          "url": "https://github.com/RRozak"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6840496?s=40&v=4",
+          "name": "toddstrader",
+          "url": "https://github.com/toddstrader"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/140522618?s=40&v=4",
+          "name": "YilouWang",
+          "url": "https://github.com/YilouWang"
         }
       ]
     },
@@ -148,6 +148,43 @@
       ]
     },
     {
+      "title": "lowRISC/opentitan",
+      "url": "https://github.com/lowRISC/opentitan",
+      "description": "OpenTitan: Open source silicon root of trust",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "3,811",
+      "forks": "1,181",
+      "addStars": "24",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/104845?s=40&v=4",
+          "name": "rswarbrick",
+          "url": "https://github.com/rswarbrick"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/41358501?s=40&v=4",
+          "name": "msfschaffner",
+          "url": "https://github.com/msfschaffner"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/11466553?s=40&v=4",
+          "name": "cindychip",
+          "url": "https://github.com/cindychip"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5633066?s=40&v=4",
+          "name": "timothytrippel",
+          "url": "https://github.com/timothytrippel"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/20307557?s=40&v=4",
+          "name": "vogelpi",
+          "url": "https://github.com/vogelpi"
+        }
+      ]
+    },
+    {
       "title": "chipsalliance/caliptra-ss",
       "url": "https://github.com/chipsalliance/caliptra-ss",
       "description": "HW Design Collateral for Caliptra Subsystem, which comprises Caliptra RoT IP and additional manufacturer controls.",
@@ -180,76 +217,113 @@
       ]
     },
     {
-      "title": "pulp-platform/common_cells",
-      "url": "https://github.com/pulp-platform/common_cells",
-      "description": "Common SystemVerilog components",
+      "title": "openhwfoundation/cvw",
+      "url": "https://github.com/openhwfoundation/cvw",
+      "description": "CORE-V Wally is a configurable RISC-V Processor associated with RISC-V System-on-Chip Design textbook. Contains a 5-stage pipeline, support for A, B, C, D, F, M and Q extensions, and optional caches, BP, FPU, VM/MMU, AHB, RAMs, and peripherals.",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "819",
-      "forks": "211",
-      "addStars": "2",
+      "stars": "677",
+      "forks": "608",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3583291?s=40&v=4",
-          "name": "andreaskurth",
-          "url": "https://github.com/andreaskurth"
+          "avatar": "https://avatars.githubusercontent.com/u/74973295?s=40&v=4",
+          "name": "davidharrishmc",
+          "url": "https://github.com/davidharrishmc"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/17752123?s=40&v=4",
-          "name": "colluca",
-          "url": "https://github.com/colluca"
+          "avatar": "https://avatars.githubusercontent.com/u/568353?s=40&v=4",
+          "name": "rosethompson",
+          "url": "https://github.com/rosethompson"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6498078?s=40&v=4",
-          "name": "niwis",
-          "url": "https://github.com/niwis"
+          "avatar": "https://avatars.githubusercontent.com/u/25440394?s=40&v=4",
+          "name": "jordancarlin",
+          "url": "https://github.com/jordancarlin"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/109749469?s=40&v=4",
-          "name": "phsauter",
-          "url": "https://github.com/phsauter"
+          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
+          "name": "claude",
+          "url": "https://github.com/claude"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/33124232?s=40&v=4",
-          "name": "stmach",
-          "url": "https://github.com/stmach"
+          "avatar": "https://avatars.githubusercontent.com/u/51968757?s=40&v=4",
+          "name": "BBracker",
+          "url": "https://github.com/BBracker"
         }
       ]
     },
     {
-      "title": "verilator/verilator",
-      "url": "https://github.com/verilator/verilator",
-      "description": "Verilator open-source SystemVerilog simulator and lint system",
+      "title": "chipsalliance/adams-bridge",
+      "url": "https://github.com/chipsalliance/adams-bridge",
+      "description": "Post-Quantum Cryptography IP Core (ML-DSA and ML-KEM)",
       "language": "SystemVerilog",
       "languageColor": "#DAE1C2",
-      "stars": "4,131",
-      "forks": "1,008",
-      "addStars": "19",
+      "stars": "75",
+      "forks": "23",
+      "addStars": "3",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1180685?s=40&v=4",
-          "name": "wsnyder",
-          "url": "https://github.com/wsnyder"
+          "avatar": "https://avatars.githubusercontent.com/u/108370498?s=40&v=4",
+          "name": "Nitsirks",
+          "url": "https://github.com/Nitsirks"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/16000351?s=40&v=4",
-          "name": "gezalore",
-          "url": "https://github.com/gezalore"
+          "avatar": "https://avatars.githubusercontent.com/u/102058313?s=40&v=4",
+          "name": "mojtaba-bisheh",
+          "url": "https://github.com/mojtaba-bisheh"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/26442738?s=40&v=4",
-          "name": "RRozak",
-          "url": "https://github.com/RRozak"
+          "avatar": "https://avatars.githubusercontent.com/u/63821295?s=40&v=4",
+          "name": "ekarabu",
+          "url": "https://github.com/ekarabu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6840496?s=40&v=4",
-          "name": "toddstrader",
-          "url": "https://github.com/toddstrader"
+          "avatar": "https://avatars.githubusercontent.com/u/125604693?s=40&v=4",
+          "name": "upadhyayulakiran",
+          "url": "https://github.com/upadhyayulakiran"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/140522618?s=40&v=4",
-          "name": "YilouWang",
-          "url": "https://github.com/YilouWang"
+          "avatar": "https://avatars.githubusercontent.com/u/11879229?s=40&v=4",
+          "name": "calebofearth",
+          "url": "https://github.com/calebofearth"
+        }
+      ]
+    },
+    {
+      "title": "chipsalliance/i3c-core",
+      "url": "https://github.com/chipsalliance/i3c-core",
+      "description": "",
+      "language": "SystemVerilog",
+      "languageColor": "#DAE1C2",
+      "stars": "62",
+      "forks": "41",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/3785621?s=40&v=4",
+          "name": "kgugala",
+          "url": "https://github.com/kgugala"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/39563896?s=40&v=4",
+          "name": "robertszczepanski",
+          "url": "https://github.com/robertszczepanski"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/47315577?s=40&v=4",
+          "name": "mkurc-ant",
+          "url": "https://github.com/mkurc-ant"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/58303687?s=40&v=4",
+          "name": "wkkuna",
+          "url": "https://github.com/wkkuna"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/120088471?s=40&v=4",
+          "name": "mczyz-antmicro",
+          "url": "https://github.com/mczyz-antmicro"
         }
       ]
     }

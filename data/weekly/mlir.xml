@@ -3,18 +3,66 @@
     <title>GitHub Mlir Languages Weekly Trending</title>
     <link>https://github.com/isboyjc/github-trending-api</link>
     <description>Weekly Trending of Mlir Languages in GitHub</description>
-    <pubDate>Fri, 04 Dec 2026 07:18:15 GMT</pubDate>
+    <pubDate>Fri, 04 Dec 2026 13:18:19 GMT</pubDate>
     <item>
-      <title>triton-lang/triton</title>
-      <link>https://github.com/triton-lang/triton</link>
-      <description>Development repository for the Triton language and compiler</description>
-      <guid>https://github.com/triton-lang/triton</guid>
+      <title>triton-lang/triton-ascend</title>
+      <link>https://github.com/triton-lang/triton-ascend</link>
+      <description>Triton language and compiler for Huawei Ascend NPU</description>
+      <guid>https://github.com/triton-lang/triton-ascend</guid>
       <language>MLIR</language>
       <languageColor>#5EC8DB</languageColor>
-      <stars>20,691</stars>
-      <forks>3,475</forks>
-      <addStars>47</addStars>
+      <stars>229</stars>
+      <forks>334</forks>
+      <addStars>4</addStars>
       <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/27532842?s=40&amp;v=4</avatar>
+          <name>hongziqi</name>
+          <url>https://github.com/hongziqi</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/2306281?s=40&amp;v=4</avatar>
+          <name>Jokeren</name>
+          <url>https://github.com/Jokeren</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/24322263?s=40&amp;v=4</avatar>
+          <name>ThomasRaoux</name>
+          <url>https://github.com/ThomasRaoux</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/150663?s=40&amp;v=4</avatar>
+          <name>jlebar</name>
+          <url>https://github.com/jlebar</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/13238737?s=40&amp;v=4</avatar>
+          <name>peterbell10</name>
+          <url>https://github.com/peterbell10</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>intel/intel-xpu-backend-for-triton</title>
+      <link>https://github.com/intel/intel-xpu-backend-for-triton</link>
+      <description>OpenAI Triton backend for Intel® GPUs</description>
+      <guid>https://github.com/intel/intel-xpu-backend-for-triton</guid>
+      <language>MLIR</language>
+      <languageColor>#5EC8DB</languageColor>
+      <stars>279</stars>
+      <forks>122</forks>
+      <addStars>1</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/54643204?s=40&amp;v=4</avatar>
+          <name>whitneywhtsang</name>
+          <url>https://github.com/whitneywhtsang</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/45976948?s=40&amp;v=4</avatar>
+          <name>anmyachev</name>
+          <url>https://github.com/anmyachev</url>
+        </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/614788?s=40&amp;v=4</avatar>
           <name>ptillet</name>
@@ -30,15 +78,43 @@
           <name>ThomasRaoux</name>
           <url>https://github.com/ThomasRaoux</url>
         </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>onnx/onnx-mlir</title>
+      <link>https://github.com/onnx/onnx-mlir</link>
+      <description>Representation and Reference Lowering of ONNX Models in MLIR Compiler Infrastructure</description>
+      <guid>https://github.com/onnx/onnx-mlir</guid>
+      <language>MLIR</language>
+      <languageColor>#5EC8DB</languageColor>
+      <stars>1,079</stars>
+      <forks>461</forks>
+      <addStars>5</addStars>
+      <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/13238737?s=40&amp;v=4</avatar>
-          <name>peterbell10</name>
-          <url>https://github.com/peterbell10</url>
+          <avatar>https://avatars.githubusercontent.com/u/1230113?s=40&amp;v=4</avatar>
+          <name>tungld</name>
+          <url>https://github.com/tungld</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/3291265?s=40&amp;v=4</avatar>
-          <name>lezcano</name>
-          <url>https://github.com/lezcano</url>
+          <avatar>https://avatars.githubusercontent.com/u/7581397?s=40&amp;v=4</avatar>
+          <name>AlexandreEichenberger</name>
+          <url>https://github.com/AlexandreEichenberger</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/29127324?s=40&amp;v=4</avatar>
+          <name>chentong319</name>
+          <url>https://github.com/chentong319</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/6410074?s=40&amp;v=4</avatar>
+          <name>tjingrant</name>
+          <url>https://github.com/tjingrant</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/1168486?s=40&amp;v=4</avatar>
+          <name>doru1004</name>
+          <url>https://github.com/doru1004</url>
         </contributor>
       </contributors>
     </item>
@@ -81,20 +157,20 @@
       </contributors>
     </item>
     <item>
-      <title>triton-lang/triton-ascend</title>
-      <link>https://github.com/triton-lang/triton-ascend</link>
-      <description>Triton language and compiler for Huawei Ascend NPU</description>
-      <guid>https://github.com/triton-lang/triton-ascend</guid>
+      <title>triton-lang/triton</title>
+      <link>https://github.com/triton-lang/triton</link>
+      <description>Development repository for the Triton language and compiler</description>
+      <guid>https://github.com/triton-lang/triton</guid>
       <language>MLIR</language>
       <languageColor>#5EC8DB</languageColor>
-      <stars>229</stars>
-      <forks>334</forks>
-      <addStars>4</addStars>
+      <stars>20,693</stars>
+      <forks>3,477</forks>
+      <addStars>47</addStars>
       <contributors>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/27532842?s=40&amp;v=4</avatar>
-          <name>hongziqi</name>
-          <url>https://github.com/hongziqi</url>
+          <avatar>https://avatars.githubusercontent.com/u/614788?s=40&amp;v=4</avatar>
+          <name>ptillet</name>
+          <url>https://github.com/ptillet</url>
         </contributor>
         <contributor>
           <avatar>https://avatars.githubusercontent.com/u/2306281?s=40&amp;v=4</avatar>
@@ -107,14 +183,52 @@
           <url>https://github.com/ThomasRaoux</url>
         </contributor>
         <contributor>
-          <avatar>https://avatars.githubusercontent.com/u/150663?s=40&amp;v=4</avatar>
-          <name>jlebar</name>
-          <url>https://github.com/jlebar</url>
-        </contributor>
-        <contributor>
           <avatar>https://avatars.githubusercontent.com/u/13238737?s=40&amp;v=4</avatar>
           <name>peterbell10</name>
           <url>https://github.com/peterbell10</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3291265?s=40&amp;v=4</avatar>
+          <name>lezcano</name>
+          <url>https://github.com/lezcano</url>
+        </contributor>
+      </contributors>
+    </item>
+    <item>
+      <title>openxla/stablehlo</title>
+      <link>https://github.com/openxla/stablehlo</link>
+      <description>Backward compatible ML compute opset inspired by HLO/MHLO</description>
+      <guid>https://github.com/openxla/stablehlo</guid>
+      <language>MLIR</language>
+      <languageColor>#5EC8DB</languageColor>
+      <stars>736</stars>
+      <forks>244</forks>
+      <addStars>5</addStars>
+      <contributors>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/3036970?s=40&amp;v=4</avatar>
+          <name>GleasonK</name>
+          <url>https://github.com/GleasonK</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/31293323?s=40&amp;v=4</avatar>
+          <name>ghpvnist</name>
+          <url>https://github.com/ghpvnist</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/5316885?s=40&amp;v=4</avatar>
+          <name>sdasgup3</name>
+          <url>https://github.com/sdasgup3</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/28677454?s=40&amp;v=4</avatar>
+          <name>mlevesquedion</name>
+          <url>https://github.com/mlevesquedion</url>
+        </contributor>
+        <contributor>
+          <avatar>https://avatars.githubusercontent.com/u/154359538?s=40&amp;v=4</avatar>
+          <name>abhigunj</name>
+          <url>https://github.com/abhigunj</url>
         </contributor>
       </contributors>
     </item>
