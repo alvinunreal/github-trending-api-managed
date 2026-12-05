@@ -2,7 +2,7 @@
   "title": "GitHub Rust Languages Weekly Trending",
   "description": "Weekly Trending of Rust Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 05 Dec 2026 07:18:14 GMT",
+  "pubDate": "Sat, 05 Dec 2026 13:18:15 GMT",
   "items": [
     {
       "title": "magnitudedev/magnitude",
@@ -10,7 +10,7 @@
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,742",
+      "stars": "9,752",
       "forks": "728",
       "addStars": "677",
       "contributors": [
@@ -42,8 +42,8 @@
       "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,945",
-      "forks": "3,658",
+      "stars": "34,961",
+      "forks": "3,660",
       "addStars": "637",
       "contributors": [
         {
@@ -74,67 +74,13 @@
       ]
     },
     {
-      "title": "starship/starship",
-      "url": "https://github.com/starship/starship",
-      "description": "☄🌌️ The minimal, blazing-fast, and infinitely customizable prompt for any shell!",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "61,179",
-      "forks": "2,899",
-      "addStars": "286",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4658208?s=40&v=4",
-          "name": "matchai",
-          "url": "https://github.com/matchai"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/835177?s=40&v=4",
-          "name": "davidkna",
-          "url": "https://github.com/davidkna"
-        }
-      ]
-    },
-    {
-      "title": "sharkdp/bat",
-      "url": "https://github.com/sharkdp/bat",
-      "description": "A cat(1) clone with wings.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "61,783",
-      "forks": "2,342",
-      "addStars": "339",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4209276?s=40&v=4",
-          "name": "sharkdp",
-          "url": "https://github.com/sharkdp"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11882719?s=40&v=4",
-          "name": "keith-hall",
-          "url": "https://github.com/keith-hall"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/115040?s=40&v=4",
-          "name": "Enselic",
-          "url": "https://github.com/Enselic"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/32112321?s=40&v=4",
-          "name": "eth-p",
-          "url": "https://github.com/eth-p"
-        }
-      ]
-    },
-    {
       "title": "rustdesk/rustdesk",
       "url": "https://github.com/rustdesk/rustdesk",
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "133,278",
-      "forks": "21,724",
+      "stars": "133,330",
+      "forks": "21,736",
       "addStars": "1,483",
       "contributors": [
         {
@@ -165,71 +111,34 @@
       ]
     },
     {
-      "title": "biomejs/biome",
-      "url": "https://github.com/biomejs/biome",
-      "description": "A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.",
+      "title": "ajeetdsouza/zoxide",
+      "url": "https://github.com/ajeetdsouza/zoxide",
+      "description": "A smarter cd command. Supports all major shells.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "26,351",
-      "forks": "1,545",
-      "addStars": "136",
+      "stars": "41,026",
+      "forks": "1,046",
+      "addStars": "273",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/602478?s=40&v=4",
-          "name": "ematipico",
-          "url": "https://github.com/ematipico"
+          "avatar": "https://avatars.githubusercontent.com/u/1777663?s=40&v=4",
+          "name": "ajeetdsouza",
+          "url": "https://github.com/ajeetdsouza"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1808807?s=40&v=4",
-          "name": "dyc3",
-          "url": "https://github.com/dyc3"
+          "avatar": "https://avatars.githubusercontent.com/u/28582702?s=40&v=4",
+          "name": "cole-h",
+          "url": "https://github.com/cole-h"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/2358560?s=40&v=4",
-          "name": "Conaclos",
-          "url": "https://github.com/Conaclos"
+          "avatar": "https://avatars.githubusercontent.com/u/3819725?s=40&v=4",
+          "name": "alin23",
+          "url": "https://github.com/alin23"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/853712?s=40&v=4",
-          "name": "sebmck",
-          "url": "https://github.com/sebmck"
-        }
-      ]
-    },
-    {
-      "title": "hyperium/hyper",
-      "url": "https://github.com/hyperium/hyper",
-      "description": "An HTTP library for Rust",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "16,545",
-      "forks": "1,860",
-      "addStars": "66",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/51479?s=40&v=4",
-          "name": "seanmonstar",
-          "url": "https://github.com/seanmonstar"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/4745181?s=40&v=4",
-          "name": "reem",
-          "url": "https://github.com/reem"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16907501?s=40&v=4",
-          "name": "tottoto",
-          "url": "https://github.com/tottoto"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/2781017?s=40&v=4",
-          "name": "pyfisch",
-          "url": "https://github.com/pyfisch"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/14314532?s=40&v=4",
-          "name": "weihanglo",
-          "url": "https://github.com/weihanglo"
+          "avatar": "https://avatars.githubusercontent.com/u/52391318?s=40&v=4",
+          "name": "ump45nose",
+          "url": "https://github.com/ump45nose"
         }
       ]
     },
@@ -239,7 +148,7 @@
       "description": "A secure Python sandbox, written in Rust, for code written by AI.",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "9,252",
+      "stars": "9,254",
       "forks": "534",
       "addStars": "233",
       "contributors": [
@@ -271,140 +180,39 @@
       ]
     },
     {
-      "title": "trycua/cua",
-      "url": "https://github.com/trycua/cua",
-      "description": "Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.",
+      "title": "hyperium/hyper",
+      "url": "https://github.com/hyperium/hyper",
+      "description": "An HTTP library for Rust",
       "language": "Rust",
       "languageColor": "#dea584",
-      "stars": "34,260",
-      "forks": "2,583",
-      "addStars": "1,152",
+      "stars": "16,550",
+      "forks": "1,860",
+      "addStars": "66",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/195596869?s=40&v=4",
-          "name": "f-trycua",
-          "url": "https://github.com/f-trycua"
+          "avatar": "https://avatars.githubusercontent.com/u/51479?s=40&v=4",
+          "name": "seanmonstar",
+          "url": "https://github.com/seanmonstar"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
+          "avatar": "https://avatars.githubusercontent.com/u/4745181?s=40&v=4",
+          "name": "reem",
+          "url": "https://github.com/reem"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/3820588?s=40&v=4",
-          "name": "ddupont808",
-          "url": "https://github.com/ddupont808"
+          "avatar": "https://avatars.githubusercontent.com/u/16907501?s=40&v=4",
+          "name": "tottoto",
+          "url": "https://github.com/tottoto"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/44902825?s=40&v=4",
-          "name": "injaneity",
-          "url": "https://github.com/injaneity"
-        }
-      ]
-    },
-    {
-      "title": "jub0t/Concat",
-      "url": "https://github.com/jub0t/Concat",
-      "description": "The open-source CapCut alternative.",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "24,720",
-      "forks": "3,050",
-      "addStars": "2,389",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/57962439?s=40&v=4",
-          "name": "jub0t",
-          "url": "https://github.com/jub0t"
+          "avatar": "https://avatars.githubusercontent.com/u/2781017?s=40&v=4",
+          "name": "pyfisch",
+          "url": "https://github.com/pyfisch"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/81847?s=40&v=4",
-          "name": "claude",
-          "url": "https://github.com/claude"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/390212?s=40&v=4",
-          "name": "Domica",
-          "url": "https://github.com/Domica"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/81857005?s=40&v=4",
-          "name": "marcinx98x",
-          "url": "https://github.com/marcinx98x"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/199161495?s=40&v=4",
-          "name": "cursoragent",
-          "url": "https://github.com/cursoragent"
-        }
-      ]
-    },
-    {
-      "title": "stalwartlabs/stalwart",
-      "url": "https://github.com/stalwartlabs/stalwart",
-      "description": "All-in-one Mail & Collaboration server. Secure, scalable and fluent in every protocol (IMAP, JMAP, SMTP, CalDAV, CardDAV, WebDAV).",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "16,761",
-      "forks": "1,125",
-      "addStars": "291",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/11444311?s=40&v=4",
-          "name": "mdecimus",
-          "url": "https://github.com/mdecimus"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/279488187?s=40&v=4",
-          "name": "stalwart-labs",
-          "url": "https://github.com/stalwart-labs"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/31735039?s=40&v=4",
-          "name": "vickunwu",
-          "url": "https://github.com/vickunwu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1345795?s=40&v=4",
-          "name": "rmsc",
-          "url": "https://github.com/rmsc"
-        }
-      ]
-    },
-    {
-      "title": "LadybirdBrowser/ladybird",
-      "url": "https://github.com/LadybirdBrowser/ladybird",
-      "description": "Truly independent web browser",
-      "language": "Rust",
-      "languageColor": "#dea584",
-      "stars": "70,481",
-      "forks": "3,393",
-      "addStars": "846",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5954907?s=40&v=4",
-          "name": "awesomekling",
-          "url": "https://github.com/awesomekling"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/5600524?s=40&v=4",
-          "name": "trflynn89",
-          "url": "https://github.com/trflynn89"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/45686940?s=40&v=4",
-          "name": "kalenikaliaksandr",
-          "url": "https://github.com/kalenikaliaksandr"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/222642?s=40&v=4",
-          "name": "AtkinsSJ",
-          "url": "https://github.com/AtkinsSJ"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/35911232?s=40&v=4",
-          "name": "shannonbooth",
-          "url": "https://github.com/shannonbooth"
+          "avatar": "https://avatars.githubusercontent.com/u/14314532?s=40&v=4",
+          "name": "weihanglo",
+          "url": "https://github.com/weihanglo"
         }
       ]
     }

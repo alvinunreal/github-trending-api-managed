@@ -2,7 +2,7 @@
   "title": "GitHub Fortran Languages Weekly Trending",
   "description": "Weekly Trending of Fortran Languages in GitHub",
   "link": "https://github.com/isboyjc/github-trending-api",
-  "pubDate": "Sat, 05 Dec 2026 07:18:14 GMT",
+  "pubDate": "Sat, 05 Dec 2026 13:18:15 GMT",
   "items": [
     {
       "title": "cp2k/cp2k",
@@ -79,43 +79,6 @@
       ]
     },
     {
-      "title": "MetOffice/lfric_core",
-      "url": "https://github.com/MetOffice/lfric_core",
-      "description": "LFRic Infrastructure",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": "29",
-      "forks": "82",
-      "addStars": "1",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/24609575?s=40&v=4",
-          "name": "andrewcoughtrie",
-          "url": "https://github.com/andrewcoughtrie"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26217166?s=40&v=4",
-          "name": "MatthewHambley",
-          "url": "https://github.com/MatthewHambley"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/109733895?s=40&v=4",
-          "name": "james-bruten-mo",
-          "url": "https://github.com/james-bruten-mo"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26921912?s=40&v=4",
-          "name": "mike-hobson",
-          "url": "https://github.com/mike-hobson"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/26165365?s=40&v=4",
-          "name": "stevemullerworth",
-          "url": "https://github.com/stevemullerworth"
-        }
-      ]
-    },
-    {
       "title": "JuliaPackaging/Yggdrasil",
       "url": "https://github.com/JuliaPackaging/Yggdrasil",
       "description": "Collection of builder repositories for BinaryBuilder.jl",
@@ -153,6 +116,43 @@
       ]
     },
     {
+      "title": "MetOffice/lfric_core",
+      "url": "https://github.com/MetOffice/lfric_core",
+      "description": "LFRic Infrastructure",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "29",
+      "forks": "82",
+      "addStars": "1",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/24609575?s=40&v=4",
+          "name": "andrewcoughtrie",
+          "url": "https://github.com/andrewcoughtrie"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26217166?s=40&v=4",
+          "name": "MatthewHambley",
+          "url": "https://github.com/MatthewHambley"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/109733895?s=40&v=4",
+          "name": "james-bruten-mo",
+          "url": "https://github.com/james-bruten-mo"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26921912?s=40&v=4",
+          "name": "mike-hobson",
+          "url": "https://github.com/mike-hobson"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/26165365?s=40&v=4",
+          "name": "stevemullerworth",
+          "url": "https://github.com/stevemullerworth"
+        }
+      ]
+    },
+    {
       "title": "MetOffice/lfric_apps",
       "url": "https://github.com/MetOffice/lfric_apps",
       "description": "LFRic Applications",
@@ -186,6 +186,80 @@
           "avatar": "https://avatars.githubusercontent.com/u/135141261?s=40&v=4",
           "name": "iboutle",
           "url": "https://github.com/iboutle"
+        }
+      ]
+    },
+    {
+      "title": "MCSclimate/MCT",
+      "url": "https://github.com/MCSclimate/MCT",
+      "description": "Model Coupling Tookit",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "53",
+      "forks": "21",
+      "addStars": "0",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/947068?s=40&v=4",
+          "name": "rljacob",
+          "url": "https://github.com/rljacob"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/1740206?s=40&v=4",
+          "name": "quantheory",
+          "url": "https://github.com/quantheory"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6126104?s=40&v=4",
+          "name": "jedwards4b",
+          "url": "https://github.com/jedwards4b"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5412?s=40&v=4",
+          "name": "steder",
+          "url": "https://github.com/steder"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/13952101?s=40&v=4",
+          "name": "Katetc",
+          "url": "https://github.com/Katetc"
+        }
+      ]
+    },
+    {
+      "title": "Deltares/Delft3D",
+      "url": "https://github.com/Deltares/Delft3D",
+      "description": "Repository for Delft3D FM and Delft3D 4 kernels",
+      "language": "Fortran",
+      "languageColor": "#4d41b1",
+      "stars": "81",
+      "forks": "32",
+      "addStars": "3",
+      "contributors": [
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5548762?s=40&v=4",
+          "name": "hrajagers",
+          "url": "https://github.com/hrajagers"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/6339386?s=40&v=4",
+          "name": "adrimourits",
+          "url": "https://github.com/adrimourits"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/107472557?s=40&v=4",
+          "name": "harmenwierenga",
+          "url": "https://github.com/harmenwierenga"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/5485622?s=40&v=4",
+          "name": "arthurvd",
+          "url": "https://github.com/arthurvd"
+        },
+        {
+          "avatar": "https://avatars.githubusercontent.com/u/65903759?s=40&v=4",
+          "name": "michelle-deltares",
+          "url": "https://github.com/michelle-deltares"
         }
       ]
     },
@@ -233,7 +307,7 @@
       "language": "Fortran",
       "languageColor": "#4d41b1",
       "stars": "1,822",
-      "forks": "910",
+      "forks": "911",
       "addStars": "8",
       "contributors": [
         {
@@ -301,43 +375,6 @@
       ]
     },
     {
-      "title": "ElmerCSC/elmerfem",
-      "url": "https://github.com/ElmerCSC/elmerfem",
-      "description": "Official git repository of Elmer FEM software",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": "1,807",
-      "forks": "420",
-      "addStars": "16",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/6664192?s=40&v=4",
-          "name": "raback",
-          "url": "https://github.com/raback"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10917604?s=40&v=4",
-          "name": "mmalinen",
-          "url": "https://github.com/mmalinen"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/10937930?s=40&v=4",
-          "name": "juharu",
-          "url": "https://github.com/juharu"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/975622?s=40&v=4",
-          "name": "ettaka",
-          "url": "https://github.com/ettaka"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/7487289?s=40&v=4",
-          "name": "juhanikataja",
-          "url": "https://github.com/juhanikataja"
-        }
-      ]
-    },
-    {
       "title": "GEOS-ESM/MAPL",
       "url": "https://github.com/GEOS-ESM/MAPL",
       "description": "MAPL is a foundation layer of the GEOS architecture, whose original purpose is to supplement the Earth System Modeling Framework (ESMF)",
@@ -375,39 +412,39 @@
       ]
     },
     {
-      "title": "MCSclimate/MCT",
-      "url": "https://github.com/MCSclimate/MCT",
-      "description": "Model Coupling Tookit",
+      "title": "ElmerCSC/elmerfem",
+      "url": "https://github.com/ElmerCSC/elmerfem",
+      "description": "Official git repository of Elmer FEM software",
       "language": "Fortran",
       "languageColor": "#4d41b1",
-      "stars": "53",
-      "forks": "21",
-      "addStars": "0",
+      "stars": "1,807",
+      "forks": "420",
+      "addStars": "16",
       "contributors": [
         {
-          "avatar": "https://avatars.githubusercontent.com/u/947068?s=40&v=4",
-          "name": "rljacob",
-          "url": "https://github.com/rljacob"
+          "avatar": "https://avatars.githubusercontent.com/u/6664192?s=40&v=4",
+          "name": "raback",
+          "url": "https://github.com/raback"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/1740206?s=40&v=4",
-          "name": "quantheory",
-          "url": "https://github.com/quantheory"
+          "avatar": "https://avatars.githubusercontent.com/u/10917604?s=40&v=4",
+          "name": "mmalinen",
+          "url": "https://github.com/mmalinen"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/6126104?s=40&v=4",
-          "name": "jedwards4b",
-          "url": "https://github.com/jedwards4b"
+          "avatar": "https://avatars.githubusercontent.com/u/10937930?s=40&v=4",
+          "name": "juharu",
+          "url": "https://github.com/juharu"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/5412?s=40&v=4",
-          "name": "steder",
-          "url": "https://github.com/steder"
+          "avatar": "https://avatars.githubusercontent.com/u/975622?s=40&v=4",
+          "name": "ettaka",
+          "url": "https://github.com/ettaka"
         },
         {
-          "avatar": "https://avatars.githubusercontent.com/u/13952101?s=40&v=4",
-          "name": "Katetc",
-          "url": "https://github.com/Katetc"
+          "avatar": "https://avatars.githubusercontent.com/u/7487289?s=40&v=4",
+          "name": "juhanikataja",
+          "url": "https://github.com/juhanikataja"
         }
       ]
     },
@@ -482,43 +519,6 @@
           "avatar": "https://avatars.githubusercontent.com/u/7565064?s=40&v=4",
           "name": "glemieux",
           "url": "https://github.com/glemieux"
-        }
-      ]
-    },
-    {
-      "title": "Reference-LAPACK/lapack",
-      "url": "https://github.com/Reference-LAPACK/lapack",
-      "description": "LAPACK development repository",
-      "language": "Fortran",
-      "languageColor": "#4d41b1",
-      "stars": "1,929",
-      "forks": "524",
-      "addStars": "3",
-      "contributors": [
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1789628?s=40&v=4",
-          "name": "langou",
-          "url": "https://github.com/langou"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/23096186?s=40&v=4",
-          "name": "ACSimon33",
-          "url": "https://github.com/ACSimon33"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16517625?s=40&v=4",
-          "name": "weslleyspereira",
-          "url": "https://github.com/weslleyspereira"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/1015908?s=40&v=4",
-          "name": "scr2016",
-          "url": "https://github.com/scr2016"
-        },
-        {
-          "avatar": "https://avatars.githubusercontent.com/u/16792376?s=40&v=4",
-          "name": "julielangou",
-          "url": "https://github.com/julielangou"
         }
       ]
     }
